@@ -1,4 +1,4 @@
-<h1 align="center">SteamDB AppID Copier</h1>
+<h1 align="center">SteamDB AppID Copier <a href="https://github.com/megatocha"><picture><source media="(max-width: 1160px)" srcset=".github/leafen/none.svg"><source media="(prefers-color-scheme: dark)" srcset=".github/leafen/title-dark.svg"><img align="right" src=".github/leafen/title-light.svg" width="20%" alt="leafen.eu" title="leafen.eu"></picture></a><picture><source media="(max-width: 1160px)" srcset=".github/leafen/none.svg"><img align="left" src=".github/leafen/gap.svg" width="20%" alt=""></picture></h1>
 <div align="center">
 
 English | [Русский](./README.ru.md)
@@ -69,7 +69,7 @@ A Firefox extension that adds convenient copy buttons for Steam App IDs on Steam
 </details>
 </div>
 
-## ©️ License
+## ©️ License <a href="https://github.com/megatocha"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/leafen/line-dark.svg"><img align="right" src=".github/leafen/line-light.svg" height="38" alt="leafen.eu" title="leafen.eu"></picture></a>
 MIT License - see [LICENSE](./LICENSE) file for details
 
 <div align="center">
